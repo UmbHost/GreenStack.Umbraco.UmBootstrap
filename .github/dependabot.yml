@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: "nuget"
     directory: "/"
+    target-branch: develop
     # Umbraco releases land on Tuesdays ~06:00 UK; check mid-morning once NuGet has indexed them.
     schedule:
       interval: "weekly"
