@@ -2,8 +2,12 @@ version: 2
 updates:
   - package-ecosystem: "nuget"
     directory: "/"
+    # Umbraco releases land on Tuesdays ~06:00 UK; check mid-morning once NuGet has indexed them.
     schedule:
       interval: "weekly"
+      day: "tuesday"
+      time: "10:00"
+      timezone: "Europe/London"
     open-pull-requests-limit: 5
     groups:
       umbraco:
